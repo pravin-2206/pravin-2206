@@ -115,6 +115,7 @@ I am passionate about <b>Software Development</b> and currently focusing on
 
 <hr>
 
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=pravin-2206&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 <h2>🚀 Projects</h2>
 
@@ -236,8 +237,11 @@ Java • JDBC • MySQL
 
 <!-- <hr>
  -->
-
-
+# 📊 GitHub Stats:
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=pravin-2206&theme=transparent&hide_border=false&include_all_commits=false&count_private=false" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=pravin-2206&theme=transparent&hide_border=false" height="165" />
+</p>
 
 <h2>🤝 Connect With Me</h2>
 
